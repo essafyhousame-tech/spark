@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(180deg, #f5f5f5, #e9ecef);
+}
+
+.app {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+}
+
+.header h2 {
+  color: #ff6b3d;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 15px;
+  margin-top: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.streak .days {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.streak span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.streak .active {
+  background: #ff6b3d;
+  color: white;
+}
+
+.challenge img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.challenge button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #adb5bd;
+  color: white;
+  margin-top: 10px;
+}
+
+.achievements .top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.item {
+  background: #f1f3f5;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
